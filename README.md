@@ -1,1 +1,0 @@
-# auth_training_superprof_2026
